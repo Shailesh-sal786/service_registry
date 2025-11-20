@@ -1,0 +1,9 @@
+eureka:
+  instance:
+    hostname: localhost
+
+  client:
+      register-with-eureka: false # here registerwith eureka is marked as false, so that it itself not get register
+      fetch-registry: false
+server:
+  port: 8761
